@@ -16,3 +16,11 @@
 
 - Make it so the difficulty ramps up over time
 
+- Remove Player1 and Player2:
+>1. *make Player fully Polymorphic by adding key selections on initialization*
+
+- add PvP functionality:
+>1. *add team selections on initialization*
+>2. *add ability to actually kill other players*
+>3. *add lives*
+
