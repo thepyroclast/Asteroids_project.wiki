@@ -9,6 +9,8 @@
 >3. *Add laser gun*
 >4. *Add homing missiles*
 >5. *re-balance singularity* 
+>6. *re-balance machine-gun*
+>7. *add selection of both weapons*
 
 - Make it so the difficulty ramps up over time
 
