@@ -3,22 +3,19 @@
 
 **The current road-map is:**
 
-- Add more weapons:
->1. *Add Shotgun*
->2. *Add poison grenades*
->3. *Add laser gun*
->4. *Add homing missiles*
->5. *re-balance singularity* 
->6. *re-balance machine-gun*
->7. *add selection of both weapons*
+- Weapon additions:
+>1. *re-balance current weapons*
+>2. *add shockwave grenades
+>3. *add piercing missile*
 
-- Make it so the difficulty ramps up over time
+- Expand on  phases:
+>1. *add phases 11-20*
+>2. add seekers and the dreadnoughts and then flagships
 
 - Remove Player1 and Player2:
 >1. *make Player fully Polymorphic by adding key selections on initialization*
 
-- add PvP functionality:
->1. *add team selections on initialization*
->2. *add ability to actually kill other players*
->3. *add lives*
-
+- start work on profile selection and becoming rouge-like:
+>1. *add basic profile selection*
+>2. *make it so profile progress saves*
+>3. *find a way to add progression and upgrades*
