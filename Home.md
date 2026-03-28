@@ -15,7 +15,11 @@
 - Remove Player1 and Player2:
 >1. *make Player fully Polymorphic by adding key selections on initialization*
 
-- start work on profile selection and becoming rouge-like:
+- start work on profile selection and becoming rouge-like using json.dumps and .loads:
 >1. *add basic profile selection*
 >2. *make it so profile progress saves*
 >3. *find a way to add progression and upgrades*
+
+
+>to fit in somewhere:
+>> make asteroids not just circles
