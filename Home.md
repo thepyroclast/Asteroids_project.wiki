@@ -5,12 +5,12 @@
 
 - Weapon additions:
 >1. *re-balance current weapons*
->2. *add shockwave grenades
+>2. *add shockwave grenades*
 >3. *add piercing missile*
 
 - Expand on  phases:
 >1. *add phases 11-20*
->2. add seekers and the dreadnoughts and then flagships
+>2. *add seekers and the dreadnoughts and then flagships*
 
 - Remove Player1 and Player2:
 >1. *make Player fully Polymorphic by adding key selections on initialization*
@@ -22,4 +22,4 @@
 
 
 >to fit in somewhere:
->> make asteroids not just circles
+>> *make asteroids not just circles*
