@@ -1,0 +1,1 @@
+add a lure to drop behind the ship that givves points for lured asteroids
