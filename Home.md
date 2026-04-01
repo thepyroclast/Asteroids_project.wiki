@@ -25,3 +25,5 @@
 >> *make asteroids not just circles*
 >
 >> *streamline startup code*
+>
+>> *make CircleShape more polymorhic*
