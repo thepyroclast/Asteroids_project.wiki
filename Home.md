@@ -27,3 +27,5 @@
 >> *streamline startup code*
 >
 >> *make CircleShape more polymorhic*
+>
+>> *redesign the wiki*
