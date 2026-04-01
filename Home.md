@@ -23,5 +23,4 @@
 
 >to fit in somewhere:
 >> *make asteroids not just circles*
-
 >> *streamline startup code*
