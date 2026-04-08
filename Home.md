@@ -34,3 +34,5 @@
 >> *add selection of both weapons*
 >
 >> *add functionality to destry off-screen shots*
+> 
+>> *update crack making*
