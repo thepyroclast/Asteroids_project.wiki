@@ -26,7 +26,7 @@
 >
 >> *streamline startup code*
 >
->> *make CircleShape more polymorhic*
+>> *make CircleShape more polymorphic*
 >
 >> *redesign the wiki*
 >
