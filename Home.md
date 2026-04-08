@@ -31,3 +31,5 @@
 >> *redesign the wiki*
 >
 >> *add game versions*
+>
+>> *add selection of both weapons*
