@@ -3,10 +3,20 @@
 
 **The current road-map is:**
 
-- Weapon additions:
->1. *re-balance current weapons*
->2. *add piercing missile*
+>- Weapon additions:
+>>1. *re-balance current weapons*
+>>2. *add piercing missile*
+>3. *streamline startup code*
+>4. *make CircleShape more polymorphic*
+>5. *redesign the wiki*
+>6. *add game versions*
+>7. *add selection of both weapons*
+>8. *add functionality to destroy off-screen shots* 
+>9. *update crack making*
+>10. *clean up imports*
 
+
+POSSIBLE CHANGES:
 - Expand on  phases:
 >1. *add phases 11-20*
 >2. *add seekers and the dreadnoughts and then flagships*
@@ -19,22 +29,4 @@
 >2. *make it so profile progress saves*
 >3. *find a way to add progression and upgrades*
 
-
->to fit in somewhere:
->> *make asteroids not just circles*
->
->> *streamline startup code*
->
->> *make CircleShape more polymorphic*
->
->> *redesign the wiki*
->
->> *add game versions*
->
->> *add selection of both weapons*
->
->> *add functionality to destry off-screen shots*
-> 
->> *update crack making*
->
->> *clean up imports*
+- Make asteroids not just circles
