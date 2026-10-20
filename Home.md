@@ -10,7 +10,9 @@
 
 >- Weapon additions:
 >> *re-balance current weapons*
+>>
 >> *add piercing missile*
+>
 > *streamline startup code*
 > *make CircleShape more polymorphic*
 > *add selection of both weapons*
