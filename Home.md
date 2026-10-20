@@ -2,18 +2,21 @@
 
 
 **The current road-map is:**
+1. Redesign the wiki from the ground up and update and expand it:
+   >1. *Move roadmap to a dedicated page*
+   >2. *Create a welcome page*
+   >3. *Create a progress and updates page*
+2. Add game versions
 
 >- Weapon additions:
->>1. *re-balance current weapons*
->>2. *add piercing missile*
->3. *streamline startup code*
->4. *make CircleShape more polymorphic*
->5. *redesign the wiki*
->6. *add game versions*
->7. *add selection of both weapons*
->8. *add functionality to destroy off-screen shots* 
->9. *update crack making*
->10. *clean up imports*
+>> *re-balance current weapons*
+>> *add piercing missile*
+> *streamline startup code*
+> *make CircleShape more polymorphic*
+> *add selection of both weapons*
+> *add functionality to destroy off-screen shots* 
+> *update crack making*
+> *clean up imports*
 
 
 POSSIBLE CHANGES:
